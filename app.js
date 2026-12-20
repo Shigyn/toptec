@@ -1,4 +1,13 @@
 (() => {
+  const video = document.getElementById('video');
+  const pause = document.getElementById('pause');
+  const libelle = () => { pause.textContent = video.paused ? 'Lire la vidéo' : 'Pause'; };
+  video.addEventListener('play', libelle);
+  video.addEventListener('pause', libelle);
+  pause.addEventListener('click', () => { if (video.paused) video.play(); else video.pause(); });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(libelle);
+  libelle();
+
   const vues = [...document.querySelectorAll('#vues img')];
   const etapes = [...document.querySelectorAll('#etapes button')];
   let minuterie = 0;

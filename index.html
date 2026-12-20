@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RoofingContractor","name":"Toptec","legalName":"SARL TOPTEC","image":"https://shigyn.github.io/toptec/photos/partage.jpg?v=2","telephone":"+33626538754","email":"sarltoptec@gmail.com","foundingDate":"2014","address":{"@type":"PostalAddress","streetAddress":"79 avenue de la Cour de France","addressLocality":"Juvisy-sur-Orge","postalCode":"91260","addressCountry":"FR"}}
 </script>
@@ -20,20 +20,22 @@
 <body>
 
 <header class="tete">
-  <a class="marque" href="#haut">TOPTEC</a>
+  <a class="marque" href="#haut"><img src="photos/logo.webp" width="400" height="275" alt="Toptec"></a>
   <nav aria-label="Menu"><a href="#terrasse">Terrasses</a><a href="#metiers">Métiers</a><a href="#fuite">Fuites</a><a href="#entreprise">L'entreprise</a></nav>
   <a class="tel" href="tel:+33626538754">06 26 53 87 54</a>
 </header>
 
 <main id="haut">
   <section class="ouverture">
-    <div class="enveloppe">
-      <div class="ouverture-texte">
+    <video id="video" muted loop playsinline preload="metadata" poster="video/depart.webp" aria-label="Chantiers Toptec : toiture en tuiles, dalles sur plots, charpente et maçonnerie">
+      <source src="video/toptec-mobile.mp4" type="video/mp4" media="(max-width: 860px)">
+      <source src="video/toptec.mp4" type="video/mp4">
+    </video>
+    <button class="pause" id="pause" type="button">Pause</button>
+    <div class="ouverture-texte">
       <h1>Votre toiture, du neuf à la&nbsp;réparation.</h1>
       <p>Étanchéité, couverture, charpente et bardage. Neuf, rénovation et dépannage, depuis Juvisy-sur-Orge.</p>
       <div class="actions"><a class="btn" href="tel:+33626538754">Appeler le 06 26 53 87 54</a><a class="lien" href="#devis">Demander un devis</a></div>
-      </div>
-      <img src="photos/equipe.webp" width="720" height="960" alt="L'équipe sur un chantier de charpente" fetchpriority="high">
     </div>
   </section>
 
@@ -83,7 +85,7 @@
 
   <section class="entreprise" id="entreprise" aria-labelledby="t-entreprise">
     <div class="enveloppe entreprise-grille">
-      <img src="photos/toit-clair.webp" width="720" height="900" loading="lazy" alt="Toit-terrasse gravillonné avec ses garde-corps, au-dessus de la ville">
+      <img src="photos/equipe.webp" width="720" height="960" loading="lazy" alt="L'équipe sur un chantier de charpente">
       <div>
         <h2 id="t-entreprise">Une équipe de chantier, pas un standard.</h2>
         <dl>
@@ -116,6 +118,6 @@
 
 <footer class="pied"><div class="enveloppe"><p class="marque">TOPTEC</p><p>SARL Toptec, 79 avenue de la Cour de France, 91260 Juvisy-sur-Orge</p><p class="petit">Aperçu du site</p></div></footer>
 <a class="appel-mobile" href="tel:+33626538754">Appeler Toptec</a>
-<script src="app.js?v=1" defer></script>
+<script src="app.js?v=2" defer></script>
 </body>
 </html>
